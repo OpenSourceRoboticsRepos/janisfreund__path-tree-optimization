@@ -4,7 +4,7 @@
 # front end (github.com/janisfreund/thesis-pybullet) for the benchmark scenarios.
 #
 # Build (C++ library, thesis demos and the Python bindings of the modified OMPL
-# modules util/base/geometric; about 1 h with 3 jobs):
+# modules util/base/geometric; about 15 min with 3 jobs on our machine):
 #   docker build --progress=plain -t osrr/janisfreund__path-tree-optimization:demo .
 #
 # Run the headless benchmark demo (door environment, default vs camera-based
